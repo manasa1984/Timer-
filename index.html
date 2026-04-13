@@ -1,0 +1,27 @@
+<div class="circle-container">
+
+  <svg width="250" height="250">
+
+    <circle cx="125" cy="125" r="100" stroke="#333" stroke-width="10" fill="none" />
+
+    <circle id="progress" cx="125" cy="125" r="100" stroke="#00ffcc" stroke-width="10" fill="none" stroke-linecap="round" />
+
+  </svg>
+
+  <div class="time" id="time">144h 0m</div>
+
+</div>
+
+<div class="buttons">
+
+  <button onclick="subtract(1)">-1 Min</button>
+
+  <button onclick="subtract(5)">-5 Min</button>
+
+  <button onclick="subtract(30)">-30 Min</button>
+
+  <button onclick="subtract(60)">-1 Std</button>
+
+</div>
+
+<button class="reset" onclick="resetTime()">Reset</button>
